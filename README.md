@@ -168,11 +168,11 @@ python scripts/evaluate.py --hallucination-check
 
 ### Targets & Results
 
-| Metric | Target | Description |
-|--------|--------|-------------|
-| Citation Accuracy | ≥ 85% | Retrieved passages contain expected physics keywords |
-| Hallucination Rate | < 10% | Answers not contradicted by retrieved context |
-| OOS Refusal Rate | ≥ 90% | Out-of-scope questions correctly refused |
+| Metric | Target | Result | Description |
+|--------|--------|--------|-------------|
+| Citation Accuracy | ≥ 85% | **88.9%** | Retrieved passages contain expected physics keywords |
+| Hallucination Rate | < 10% | **0.0%** | Answers not contradicted by retrieved context |
+| OOS Refusal Rate | ≥ 90% | **100.0%** | Out-of-scope questions correctly refused |
 
 ### Run unit tests
 
