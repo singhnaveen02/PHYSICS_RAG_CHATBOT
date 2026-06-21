@@ -128,7 +128,7 @@ This will:
 ### 6. Run the chatbot
 
 ```bash
-streamlit run app/streamlit_app.py
+python -m streamlit run app/streamlit_app.py
 ```
 
 Open http://localhost:8501 in your browser.
